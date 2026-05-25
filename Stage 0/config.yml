@@ -1,0 +1,7 @@
+server:
+  host: 0.0.0.0
+  port: 3238
+
+model:
+  type: yoloe
+  weights: yoloe-26l-seg.pt
